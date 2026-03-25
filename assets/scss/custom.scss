@@ -1,0 +1,21 @@
+.site-footer section {
+    margin: 0.3rem 0;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 4px;
+  background: #3b82f6;
+  z-index: 9999;
+}
+
+.article-stats {
+    font-size: 1.1rem;
+    color: #555;
+    margin-top: 1.1rem;
+}

@@ -1,0 +1,89 @@
+baseURL = 'https://Afeikfc.github.io/'
+languageCode = 'zh-cn'
+title = '阿飞的博客'
+theme = 'stack'
+
+[menu]
+    [[menu.main]]
+        name = "首页"
+        url = "/"
+        weight = 1
+    [[menu.main]]
+        name = "文章"
+        url = "/posts/"
+        weight = 2
+
+[params.widgets]
+homepage = [
+    { type = "search" },
+    { type = "archives" },
+    { type = "categories" },
+    { type = "tag-cloud" }
+]
+
+[params]
+mainSections = ["posts"]
+
+[params.sidebar]
+subtitle = "记录技术与生活"
+
+[params.sidebar.avatar]
+enabled = true
+local = true
+src = "img/avatar.jpg"
+
+[params.article]
+readingTime = true
+toc = true
+showUpdateTime = true
+
+[params.search]
+enable = true
+
+
+[markup.highlight]
+style = "github-dark"
+lineNos = true
+
+[params.seo]
+enable = true
+description = "阿飞的个人博客，记录技术与生活"
+keywords = ["Hugo","Stack","技术博客","网络"]
+author = "阿飞"
+
+[params.katex]
+enable = true
+
+[params.giscus]
+enable = true
+repo = "kangjd/afei-blog-comments"
+repoID = "<你的repoID>"
+category = "General"
+categoryID = "<你的categoryID>"
+mapping = "pathname"
+reactionsEnabled = true
+emitMetadata = false
+theme = "light"
+darkTheme = "transparent_dark"
+
+[params.social]  #添加社交图标
+    github = "https://github.com/Afeikfc"
+    email = "mailto:1103853655@qq.com"
+    rss = true
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+# ---------------------------------
+# 文章版权信息
+# ---------------------------------
+[params.article.license]  #增加文章版权信息
+enabled = true
+default = "CC BY-NC-SA 4.0"
+
+# ---------------------------------
+# 页脚
+# ---------------------------------
+[params.footer]
+since = 2026
+customText = "除特别声明外，本站文章均采用 CC BY-NC-SA 4.0 许可协议"
